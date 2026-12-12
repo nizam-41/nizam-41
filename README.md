@@ -39,7 +39,7 @@ I independently develop, deploy, and operate InvoiceWorld, a live commercial mul
 - **Technologies:** AWS EC2, Linux, PHP, SQLite, and Cloudflare Tunnel
 - **Highlights:** Application deployments, tenant-level data isolation, secure storage, backup and recovery, security testing, and infrastructure maintenance
 
-[Visit InvoiceWorld](https://invoiceworld.in)
+[Visit InvoiceWorld](https://invoiceworld.in) · [Read the technical case study](https://github.com/nizam-41/invoiceworld-case-study)
 
 ### Jenkins Shared Library
 
